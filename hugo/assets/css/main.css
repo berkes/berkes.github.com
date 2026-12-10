@@ -1,5 +1,6 @@
-/* Entry point: css.Build inlines these in order (see
-   layouts/_partials/css.html). Flat, one level, named after what
+/* Manifest of the stylesheet order. layouts/_partials/css.html lists
+   these same files for resources.Concat (css.Build needs Hugo >= 0.158,
+   the CI builds with an older Hugo). Flat, one level, named after what
    they style (#189). */
 @import "reset.css";
 @import "fonts.css";
