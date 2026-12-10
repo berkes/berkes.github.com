@@ -3,7 +3,7 @@ title: "kroos"
 date: 2025-07-04
 summary: "Animated simulation of frogs swimming through duckweed, leaving organic paths"
 lang: en
-selected: true
+selected: false
 params:
   image: kroos.png
   deferred_js: kroos.js
