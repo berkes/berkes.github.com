@@ -1,0 +1,20 @@
+{{/*
+Zoom image
+
+Usage:
+  {{< zoom src="some_image.png" alt="Some Image" >}}
+
+Parameters:
+  src: image source
+  alt: image alt
+*/}}
+
+{{ $src := .Get "src" }}
+{{ $alt := .Get "alt" | default "" }}
+{{ $id := $src | encoding.HexEncode }}
+<a href="#zoomimage-{{ $id }}" style="cursor: zoom-in" class="zoomimage" data-dialog="{{ $id }}">
+   <img src="{{ $src }}" alt="{{ $alt }}" />
+</a>
+<dialog id="zoomimage-{{ $id }}" onclick="this.close()" class="zoomimage">
+   <img src="{{ $src }}" alt="{{ $alt }}" />
+</dialog>

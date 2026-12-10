@@ -95,5 +95,8 @@
   {{ if .Params.deferred_js }}
     <script src="./{{ .Params.deferred_js }}"></script>
   {{ end }}
+
+  {{ $mainJs := resources.Get "js/app.js" | js.Build "app.js" | minify | fingerprint }}
+  <script src="{{ $mainJs.RelPermalink }}" defer></script>
 </body>
 </html>
