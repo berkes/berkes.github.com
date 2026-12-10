@@ -12,7 +12,7 @@ describe('Works section', () => {
 
   it('lists all works on the overview, with the creative-coder intro', () => {
     cy.visit('/works.html');
-    cy.contains('h1', 'Art & Works');
+    cy.title().should('contain', 'Art & Works');
     cy.contains('Creative Coder');
     cy.contains('ber@berk.es');
     const works = ['kroos', 'lost-in-love', 'metromap', 'noodle-love'];
